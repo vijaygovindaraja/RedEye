@@ -12,7 +12,8 @@
 	"bin": {
 		"brute-ratel-parser": "parsers/brute-ratel-parser/dist/index.js",
 		"cobalt-strike-parser": "parsers/cobalt-strike-parser/dist/index.js",
-		"sliver-parser": "parsers/sliver-parser/dist/index.js"
+		"sliver-parser": "parsers/sliver-parser/dist/index.js",
+		"mythic-parser": "parsers/mythic-parser/dist/index.js"
 	},
 	"scripts": {
 		"moon": "$(yarn bin moon)",
